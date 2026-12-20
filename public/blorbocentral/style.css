@@ -115,15 +115,16 @@ header {
     margin-right: -2em;
 }
 
-header a {
+header a, header tab-link {
     color: rgb(49, 25, 165);
     margin-right: 10px;
     transition: color 0.5s;
     font-family: "Kelvinch";
     text-decoration: dotted;
+    cursor: pointer;
 }
 
-header a:hover {
+header a:hover, header tab-link:hover {
     color: rgb(212, 214, 202);
 }
 
@@ -332,6 +333,8 @@ max-width:90vw;
     overflow: hidden;
 }
 
+/*
+
 .tab-link {
     text-align: center;
     cursor: pointer;
@@ -342,6 +345,7 @@ max-width:90vw;
     display: none;
     height: 100%;
 }
+    */
 
 .active {
     display: block;
