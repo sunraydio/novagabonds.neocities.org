@@ -57,9 +57,7 @@
                 </div>
 
                 <div class="mainContent">
-                    <p>Mira is one of the main characters of in-development comic series Fruiperheroes, wherein they get to stare into the future & the past & ask the questions of what makes someone unforgivable and how far love can stretch before it becomes a ghost of what it once was.</p><br><p> </p>
-
-                    <p>character synopsis aside they're also among one of my favorite characters & one I've had since ~2017 or 2018 or something like that, so they've been someone I've taken with me from childhood into adulthood (even if they, for the most part, have remained the same in time). something about how we change and grow and find our people and sometimes our people change and grow and find new people and that is just part of life. but sometimes we try to cling to each other anyway.</p>
+                    <p>here are some silly drawings that either a) weren't finished enough to go into the main gallery or b) contain mild spoilers or things that require more context (which the lore tab can certainly provide)!</p>
 
 
                 </div>
@@ -68,6 +66,13 @@
                     <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/Screenshot%20from%202026-12-18%2001-05-06.png">
                     <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/Screenshot%20from%202026-12-20%2002-59-35.png">
                     <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/Screenshot%20from%202026-12-20%2003-04-15.png">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/Screenshot%20from%202026-12-18%2001-05-28.png">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/sketchpg2%20(3).png">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/sketchpg1%20(7).png">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/sketchpg1%20(4).png">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/Screenshot%20from%202026-12-20%2003-01-36.png">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/mirawb.jpg">
+                    <img src="https://file.garden/aTQD7UdeYkPxCZbb/gallery/mira/Screenshot%20from%202026-12-20%2002-59-10.png">
                 </div>
             </div>
 
@@ -82,5 +87,18 @@
         </div>
     </main>
 <script src="/js/gallery.js"></script>
+
+<!-- this bit is what makes the image lightbox work! -->
+<script>
+    const popover = document.getElementById("lightbox");
+
+    $('#gallery img').click(function (e) {
+        var image_src = $(this).attr("src");
+        $(this).attr('popovertarget', 'lightbox');
+        $('#lightbox').html('<img src="' + image_src + '" />');
+        popover.showPopover();
+        $('#lightbox').append('<button popovertarget="lightbox" popovertargetaction="hide">x</button>');
+    });
+</script>
 </body>
 </html>
