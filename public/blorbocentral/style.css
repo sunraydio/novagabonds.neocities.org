@@ -339,13 +339,12 @@ max-width:90vw;
     text-align: center;
     cursor: pointer;
 }
+    */
 
 .tab-content {
-    padding: 30px;
     display: none;
     height: 100%;
 }
-    */
 
 .active {
     display: block;
