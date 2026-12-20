@@ -88,17 +88,6 @@
     </main>
 <script src="/js/gallery.js"></script>
 
-<!-- this bit is what makes the image lightbox work! -->
-<script>
-    const popover = document.getElementById("lightbox");
 
-    $('#tab-content #gallery img').click(function (e) {
-        var image_src = $(this).attr("src");
-        $(this).attr('popovertarget', 'lightbox');
-        $('#lightbox').html('<img src="' + image_src + '" />');
-        popover.showPopover();
-        $('#lightbox').append('<button popovertarget="lightbox" popovertargetaction="hide">x</button>');
-    });
-</script>
 </body>
 </html>

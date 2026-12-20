@@ -25,8 +25,8 @@
 
 :root {
   /* gallery styling */
-  --minimum-img-width: 150px;
-  --maximum-img-width: 400px;
+  --minimum-img-width: 300px;
+  --maximum-img-width: 600px;
   --maximum-columns: 4;
   --image-background: #fff;
   --column-gap: var(--spacing);
