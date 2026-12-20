@@ -340,3 +340,14 @@ figure {
 .active {
     display: block;
 }
+
+
+@media only screen and (max-width: 1200px) {
+    main {
+        flex-direction: column;
+    }
+
+    .frameContainer {
+        width: 100%;
+    }
+}
