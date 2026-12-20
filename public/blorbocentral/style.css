@@ -27,7 +27,7 @@
   /* gallery styling */
   --minimum-img-width: 300px;
   --maximum-img-width: 600px;
-  --maximum-columns: 4;
+  --maximum-columns: 3;
   --image-background: #fff;
   --column-gap: var(--spacing);
 
