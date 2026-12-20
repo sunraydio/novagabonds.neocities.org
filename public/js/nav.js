@@ -112,7 +112,7 @@ document.querySelector(".sidenav").innerHTML = `
 
 
 document.querySelector(".footer").innerHTML = `
-<p2>© novagabonds 2024-∞ | <a href="https://neocities.org/site/novagabonds">neocities</a> | <a href="https://novagabonds.tumblr.com" target="_blank">tumblr</a> | <a href="/sitemap">sitemap</a></p2>
+<p2>© novagabonds 2026-∞ | <a href="https://neocities.org/site/novagabonds">neocities</a> | <a href="https://novagabonds.tumblr.com" target="_blank">tumblr</a> | <a href="/sitemap">sitemap</a></p2>
 `
 
 
