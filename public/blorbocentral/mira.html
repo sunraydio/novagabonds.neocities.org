@@ -92,7 +92,7 @@
 <script>
     const popover = document.getElementById("lightbox");
 
-    $('#gallery img').click(function (e) {
+    $('#tab-content #gallery img').click(function (e) {
         var image_src = $(this).attr("src");
         $(this).attr('popovertarget', 'lightbox');
         $('#lightbox').html('<img src="' + image_src + '" />');
