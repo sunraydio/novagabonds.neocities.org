@@ -287,6 +287,7 @@ header a:hover, header tab-link:hover {
 /* image gallery */
 #gallery {
   margin: var(--doublespacing) auto;
+  margin-right: 1em;
   display: block;
   text-align: center;
   line-height: 1.2em;
@@ -302,7 +303,6 @@ header a:hover, header tab-link:hover {
   max-width: min(var(--maximum-img-width), 100%);
   display:block;
   background-color:var(--image-background);
-  transition: transform 0.2s ease, z-index 0.05s;
   border-radius: var(--border-radius);
 }
 
@@ -313,35 +313,6 @@ margin-top: 0;
 figure {
   margin: var(--spacing) auto;
   break-inside: avoid;
-}
-
-/* lightbox */
-#gallery img:hover {
-  cursor: pointer;
-  /*outline: var(--border);*/
-  transform: scale(1.1);
-  z-index: 5;
-}
-
-#gallery img:active {
-  transition: transform .2s ease, z-index 0s;
-}
-
-#lightbox {
-  border: none;
-  outline: none;
-}
-#lightbox img {
-max-height:90vh;
-max-width:90vw;
-}
-
-::backdrop {
-  backdrop-filter: blur(2px) brightness(80%);
-}
-
-#gallery:has(~ #lightbox:popover-open) {
-  pointer-events: none;
 }
 
 .tab-header {
