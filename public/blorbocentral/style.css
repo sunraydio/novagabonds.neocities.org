@@ -287,7 +287,7 @@ header a:hover, header tab-link:hover {
 /* image gallery */
 #gallery {
   margin: var(--doublespacing) auto;
-  margin-right: 1em;
+  margin-right: 2em;
   display: block;
   text-align: center;
   line-height: 1.2em;
