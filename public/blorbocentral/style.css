@@ -23,6 +23,26 @@
     box-sizing: border-box;
 }
 
+:root {
+  /* gallery styling */
+  --minimum-img-width: 150px;
+  --maximum-img-width: 400px;
+  --maximum-columns: 4;
+  --image-background: #fff;
+  --column-gap: var(--spacing);
+
+  /* misc styling */
+  --max-width: 1200px;
+  --spacing: 15px;
+  --border-radius: 4px;
+  --underline: wavy var(--accent-light);
+  --border: 4px ridge var(--main-border-color);
+
+  /* calculations - don't worry about this */
+  --halfspacing: calc(var(--spacing) / 2);
+  --doublespacing: calc(var(--spacing) * 2)
+}
+
 body {
     background-color: rgb(3, 6, 61);
 }
