@@ -258,3 +258,105 @@ header a:hover {
 .bakugou .fullscreenImg {
     background-image: url(https://file.garden/aTQD7UdeYkPxCZbb/webdev/bk.jpg);
 }
+
+
+
+
+/* Gallery thing + tabs??? */
+/* image gallery */
+#gallery {
+  margin: var(--doublespacing) auto;
+  display: block;
+  text-align: center;
+  line-height: 1.2em;
+  font-size: .9em;
+}
+#gallery.columns {
+  columns: var(--minimum-img-width) var(--maximum-columns);
+  gap: var(--column-gap);
+}
+
+#gallery img {
+  margin: var(--spacing) auto;
+  max-width: min(var(--maximum-img-width), 100%);
+  display:block;
+  background-color:var(--image-background);
+  transition: transform 0.2s ease, z-index 0.05s;
+  border-radius: var(--border-radius);
+}
+
+#gallery img:first-of-type {
+margin-top: 0;
+}
+
+figure {
+  margin: var(--spacing) auto;
+  break-inside: avoid;
+}
+
+/* lightbox */
+#gallery img:hover {
+  cursor: pointer;
+  /*outline: var(--border);*/
+  transform: scale(1.1);
+  z-index: 5;
+}
+
+#gallery img:active {
+  transition: transform .2s ease, z-index 0s;
+}
+
+#lightbox {
+  border: none;
+  outline: none;
+}
+#lightbox img {
+max-height:90vh;
+max-width:90vw;
+}
+
+::backdrop {
+  backdrop-filter: blur(2px) brightness(80%);
+}
+
+#gallery:has(~ #lightbox:popover-open) {
+  pointer-events: none;
+}
+
+.tab-header {
+    display: flex;
+    margin-top: 1em;
+    width: 80%;
+    margin: auto;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.tab-link {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    background-color: var(--main-bg-color);
+    transition: background-color 0.3s ease;
+}
+
+.tab-link p2 {
+  font-family: "Blisstwin";
+  font-size: 1.2em;
+  color: white;
+}
+
+.tab-link:hover {
+    background-color: #352d7b;
+}
+
+.tab-content {
+    padding: 30px;
+    display: none;
+    height: 100%;
+}
+
+.active {
+    display: block;
+}
