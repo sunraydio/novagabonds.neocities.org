@@ -221,11 +221,11 @@ main {
 }
 
 
-.mira main {
+.mira .container {
     background-color: rgb(75, 65, 182);
 }
 
-.mira .infoContainer {
+.mira main {
     background-color: rgb(30, 8, 97);
 }
 
