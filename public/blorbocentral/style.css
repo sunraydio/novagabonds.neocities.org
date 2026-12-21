@@ -148,6 +148,7 @@ header a:hover, header tab-link:hover {
 
 .frameContainer {
     height: 65vh;
+    padding: 7em;
     background-color: rgb(64, 21, 33);
     background-image: url(https://file.garden/aTQD7UdeYkPxCZbb/webdev/wallpattern.jpg);
     background-blend-mode: multiply;
