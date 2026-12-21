@@ -112,6 +112,11 @@ a {
 
 
 /* blorbo page styling */
+body {
+    background-color: rgb(64, 21, 33);
+    background-image: url(https://file.garden/aTQD7UdeYkPxCZbb/webdev/wallpattern.jpg);
+    background-blend-mode: multiply;
+}
 main {
     display: flex;
     width: 100%;
@@ -149,9 +154,12 @@ header a:hover, header tab-link:hover {
 .frameContainer {
     height: 70vh;
     padding: 7em;
-    background-color: rgb(64, 21, 33);
-    background-image: url(https://file.garden/aTQD7UdeYkPxCZbb/webdev/wallpattern.jpg);
-    background-blend-mode: multiply;
+}
+
+.frameContainer img {
+    height: 60vh;
+    width: auto;
+    margin: auto;
 }
 
 .infoContainer {
@@ -185,12 +193,6 @@ header a:hover, header tab-link:hover {
     padding-right: 5em;
 }
 
-.frameContainer img {
-    height: 60vh;
-    width: auto;
-    margin: auto;
-}
-
 .down-arrow {
   position: absolute;
   top: calc(100vh - 60px);
@@ -219,7 +221,7 @@ header a:hover, header tab-link:hover {
 }
 
 
-.mira .frameContainer {
+.mira body {
     background-color: rgb(75, 65, 182);
 }
 
