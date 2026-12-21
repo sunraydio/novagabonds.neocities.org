@@ -164,7 +164,9 @@ main {
     max-height: 500px;
     display: block;
     width: auto;
-    margin: auto;
+    position: fixed;
+    top: 10%;
+    left: 10%;
 }
 
 .infoContainer {
