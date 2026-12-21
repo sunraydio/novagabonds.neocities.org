@@ -188,8 +188,8 @@ header a:hover, header tab-link:hover {
     height: 60vh;
     width: auto;
     position: sticky;
-    top: 5em;
-    left: 4em;
+    top: 5;
+    left: 6;
 }
 
 .down-arrow {
