@@ -160,7 +160,7 @@ header a:hover, header tab-link:hover {
 
 .infoContainer {
     margin: auto;
-    width: 70%;
+    width: 50%;
     background-color: rgb(140, 140, 250);
     padding: 7em;
     padding-top: 16em;
@@ -218,7 +218,7 @@ header a:hover, header tab-link:hover {
 }
 
 
-.mira .main {
+.mira main {
     background-color: rgb(75, 65, 182);
 }
 
