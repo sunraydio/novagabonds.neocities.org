@@ -148,12 +148,12 @@ header a:hover, header tab-link:hover {
 }
 
 .frameContainer {
-    height: 70vh;
+    width: 50%;
     padding: 7em;
 }
 
 .frameContainer img {
-    height: 60vh;
+    min-height: 500px;
     width: auto;
     margin: auto;
 }
