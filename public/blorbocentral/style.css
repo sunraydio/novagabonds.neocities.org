@@ -160,7 +160,7 @@ main {
 }
 
 .frameContainer img {
-    max-height: 200px;
+    max-height: 400px;
     display: block;
     width: auto;
     margin: auto;
