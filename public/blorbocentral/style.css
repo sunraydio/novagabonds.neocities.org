@@ -116,9 +116,8 @@ main {
     display: flex;
     width: 100%;
     height: 100%;
-    flex-direction:row;
+    flex-direction: column;
     flex-wrap: nowrap;
-    overflow: hidden;
 }
 
 header {
@@ -148,7 +147,7 @@ header a:hover, header tab-link:hover {
 }
 
 .frameContainer {
-    width: 50%;
+    height: 65vh;
     background-color: rgb(64, 21, 33);
     background-image: url(https://file.garden/aTQD7UdeYkPxCZbb/webdev/wallpattern.jpg);
     background-blend-mode: multiply;
@@ -187,9 +186,6 @@ header a:hover, header tab-link:hover {
 .frameContainer img {
     height: 60vh;
     width: auto;
-    position: sticky;
-    top: 5;
-    left: 6;
 }
 
 .down-arrow {
