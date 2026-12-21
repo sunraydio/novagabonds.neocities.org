@@ -149,7 +149,7 @@ header a:hover, header tab-link:hover {
 
 .frameContainer {
     width: 100%;
-    padding: 7em;
+    padding-right: 7em;
 }
 
 .frameContainer img {
