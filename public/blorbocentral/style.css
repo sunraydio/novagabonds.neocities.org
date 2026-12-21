@@ -152,7 +152,7 @@ header a:hover, header tab-link:hover {
     padding: 7em;
 }
 
-.infoContainer img {
+.frameContainer img {
     max-height: 500px;
     width: auto;
     margin: auto;
