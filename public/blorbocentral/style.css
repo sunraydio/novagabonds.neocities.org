@@ -184,31 +184,12 @@ header a:hover, header tab-link:hover {
     padding-right: 5em;
 }
 
-.frame {
-    position: relative;
-    top: 0;
-    left: 0;
-    padding: 4em;
-    padding-top: 6em;
-}
-
-.topImg {
-    width: 600px;
-    position: relative;
-    top: 0;
-    left: 0;
-    z-index: 1;
-}
-
-.bottomImg {
-    position: absolute;
-    top: 150px;
-    left: 162px;
-    height: 500px;
-}
-
-.bottomImg img {
-    height: 600px;
+.frameContainer img {
+    height: 60%;
+    width: auto;
+    position: sticky;
+    top: 5em;
+    left: 4em;
 }
 
 .down-arrow {
