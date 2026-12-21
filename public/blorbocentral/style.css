@@ -156,7 +156,7 @@ main {
 
 .frameContainer {
     width: 100%;
-    padding-right: 7em;
+    padding: 7em;
 }
 
 .frameContainer img {
