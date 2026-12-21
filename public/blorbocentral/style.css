@@ -114,6 +114,8 @@ a {
 /* blorbo page styling */
 
 .container {
+    display: flex;
+    flex-direction: row;
     width: 100%;
     height: 100%;
     background-color: rgb(64, 21, 33);
@@ -148,14 +150,13 @@ header a:hover, header tab-link:hover {
 }
 
 main {
-    margin: auto;
-    width: 50%;
+    flex-grow: 1;
     height: 100%;
     background-color: rgb(140, 140, 250);
 }
 
 .frameContainer {
-    width: 100%;
+    width: 50%;
     padding: 7em;
 }
 
