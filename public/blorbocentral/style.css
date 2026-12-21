@@ -160,7 +160,6 @@ main {
     flex-grow: 1;
     width: 50%;
     padding: 7em;
-    overflow: hidden;
 }
 
 .frameContainer img {
