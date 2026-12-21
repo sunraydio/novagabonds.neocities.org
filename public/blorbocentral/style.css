@@ -167,7 +167,7 @@ main {
 }
 
 .infoContainer {
-    padding: 7em;
+    padding-left: 7em;
     /*padding-top: 16em;*/
     padding-right: 0;
     overflow-y: scroll;
