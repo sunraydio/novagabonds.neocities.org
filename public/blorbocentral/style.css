@@ -161,16 +161,15 @@ main {
 }
 
 .frameContainer img {
-    max-height: 400px;
+    max-height: 500px;
     display: block;
     width: auto;
     margin: auto;
 }
 
 .infoContainer {
-    padding: 2em;
-    padding-left: 7em;
-    /*padding-top: 16em;*/
+    padding: 7em;
+    padding-top: 16em;
     padding-right: 0;
     overflow-y: scroll;
 }
