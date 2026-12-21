@@ -159,6 +159,7 @@ header a:hover, header tab-link:hover {
 }
 
 .infoContainer {
+    margin: auto;
     width: 70%;
     background-color: rgb(140, 140, 250);
     padding: 7em;
