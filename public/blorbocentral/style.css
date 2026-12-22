@@ -61,6 +61,14 @@ h2 {
     line-height: 1.4em;
 }
 
+h3 {
+    color: white;
+    font-family: "Kelvinch";
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+
 p {
     color: white;
     font-family: "Kelvinch";
