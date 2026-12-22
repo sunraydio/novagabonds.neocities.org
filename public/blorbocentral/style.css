@@ -333,6 +333,10 @@ figure {
         width: 100%;
     }
 
+    .frameContainer {
+        width: auto;
+    }
+
     .frameContainer img {
         max-width: 50em;
     }
