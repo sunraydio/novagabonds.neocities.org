@@ -64,9 +64,10 @@ h2 {
 h3 {
     color: white;
     font-family: "Kelvinch";
-    font-size: 2em;
+    font-size: 1.4em;
     font-weight: bold;
     margin-bottom: 1em;
+    text-align: center;
 }
 
 p {
