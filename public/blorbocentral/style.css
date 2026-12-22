@@ -340,4 +340,8 @@ figure {
     .frameContainer img {
         max-width: 50em;
     }
+
+    main {
+        padding-left: 7em;
+    }
 }
